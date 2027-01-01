@@ -43,7 +43,7 @@ async function convertFile() {
 	try {
 		const SQL = await initSqlJs({
 			locateFile: (filename) =>
-				`https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.2/${filename}`,
+				`https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.14.2/${filename}`,
 		});
 		const cdbBuffer = await file.arrayBuffer();
 		const db = cdbToSql(new Uint8Array(cdbBuffer), SQL);
